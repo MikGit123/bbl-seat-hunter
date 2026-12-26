@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bill Bryson Library — Seat Hunter &amp; Forecast</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><div class="eyebrow">DURHAM UNIVERSITY · STUDY SPACES</div>
+<h1>Bill Bryson Library — Seat Hunter &amp; Forecast</h1>
+<div class="status"><span id="clock"></span><span id="sync">Loading sync status…</span><span id="updated"></span></div></header>
+<main><div id="alert" role="status" hidden></div>
+<section class="panel"><div class="heading"><div><div class="eyebrow">OCCUPANCY ANALYSIS</div><h2>Occupancy &amp; forecast</h2></div>
+<label>Study area <select id="scope"><option value="building">Whole Building</option></select></label></div>
+<div class="controls"><label><input id="terms" type="checkbox" checked> Term Dates</label>
+<label><input id="exams" type="checkbox" checked> Exam Periods</label></div>
+<div class="legend"><span class="actual">Actual occupancy</span><span class="pred">Prediction</span><span class="band">10–90% range</span><span class="term">Term</span><span class="exam">Exam</span></div>
+<div class="chartwrap"><svg id="chart" viewBox="0 0 1000 380" role="img" aria-label="Occupancy and forecast chart"></svg><div id="tip" hidden></div></div>
+<div id="views" class="segments" aria-label="Timeframe"><button data-view="Week" aria-pressed="true">Week</button><button data-view="Month">Month</button><button data-view="Term">Term</button><button data-view="Year">Year</button></div>
+<p class="muted">Actuals are bucket averages. Longer-range projections are daily averages of sampled hours. Gaps indicate missing observations.</p></section>
+<section><h2>Live forecast summary</h2><div id="cards" class="cards"></div></section>
+<section class="panel"><h2>Best wings right now</h2><div id="best"></div></section>
+<footer>Estimates are not live seat counts. Data updates after a manual upload and successful deployment. Exam windows marked indicative require verification.</footer>
+</main><script src="app.js" defer></script></body></html>

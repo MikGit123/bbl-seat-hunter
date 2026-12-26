@@ -1,0 +1,134 @@
+{
+  "source": "https://www.durham.ac.uk/academic-dates/",
+  "exam_note": "Exam windows are illustrative planning dates; verify before use.",
+  "terms": [
+    {
+      "id": "michaelmas-2026",
+      "label": "Michaelmas 2026",
+      "start": "2026-10-05",
+      "end": "2026-12-11",
+      "type": "term"
+    },
+    {
+      "id": "epiphany-2026",
+      "label": "Epiphany 2027",
+      "start": "2027-01-11",
+      "end": "2027-03-19",
+      "type": "term"
+    },
+    {
+      "id": "easter-2026",
+      "label": "Easter 2027",
+      "start": "2027-04-26",
+      "end": "2027-06-25",
+      "type": "term"
+    },
+    {
+      "id": "michaelmas-2027",
+      "label": "Michaelmas 2027",
+      "start": "2027-10-04",
+      "end": "2027-12-10",
+      "type": "term"
+    },
+    {
+      "id": "epiphany-2027",
+      "label": "Epiphany 2028",
+      "start": "2028-01-10",
+      "end": "2028-03-17",
+      "type": "term"
+    },
+    {
+      "id": "easter-2027",
+      "label": "Easter 2028",
+      "start": "2028-04-24",
+      "end": "2028-06-23",
+      "type": "term"
+    },
+    {
+      "id": "michaelmas-2028",
+      "label": "Michaelmas 2028",
+      "start": "2028-10-02",
+      "end": "2028-12-08",
+      "type": "term"
+    },
+    {
+      "id": "epiphany-2028",
+      "label": "Epiphany 2029",
+      "start": "2029-01-08",
+      "end": "2029-03-16",
+      "type": "term"
+    },
+    {
+      "id": "easter-2028",
+      "label": "Easter 2029",
+      "start": "2029-04-23",
+      "end": "2029-06-22",
+      "type": "term"
+    }
+  ],
+  "exams": [
+    {
+      "id": "jan-2027",
+      "label": "January assessment (indicative)",
+      "start": "2027-01-04",
+      "end": "2027-01-15",
+      "type": "exam"
+    },
+    {
+      "id": "may-2027",
+      "label": "May/June exams (indicative)",
+      "start": "2027-05-03",
+      "end": "2027-06-04",
+      "type": "exam"
+    },
+    {
+      "id": "aug-2027",
+      "label": "August resits (indicative)",
+      "start": "2027-08-01",
+      "end": "2027-08-31",
+      "type": "exam"
+    },
+    {
+      "id": "jan-2028",
+      "label": "January assessment (indicative)",
+      "start": "2028-01-04",
+      "end": "2028-01-15",
+      "type": "exam"
+    },
+    {
+      "id": "may-2028",
+      "label": "May/June exams (indicative)",
+      "start": "2028-05-03",
+      "end": "2028-06-04",
+      "type": "exam"
+    },
+    {
+      "id": "aug-2028",
+      "label": "August resits (indicative)",
+      "start": "2028-08-01",
+      "end": "2028-08-31",
+      "type": "exam"
+    },
+    {
+      "id": "jan-2029",
+      "label": "January assessment (indicative)",
+      "start": "2029-01-04",
+      "end": "2029-01-15",
+      "type": "exam"
+    },
+    {
+      "id": "may-2029",
+      "label": "May/June exams (indicative)",
+      "start": "2029-05-03",
+      "end": "2029-06-04",
+      "type": "exam"
+    },
+    {
+      "id": "aug-2029",
+      "label": "August resits (indicative)",
+      "start": "2029-08-01",
+      "end": "2029-08-31",
+      "type": "exam"
+    }
+  ]
+}
